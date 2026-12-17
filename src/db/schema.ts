@@ -16,6 +16,6 @@ export const listingsTable = pgTable("listings", {
   id: serial("id").primaryKey(),
   title: varchar("title", { length: 255 }).notNull(),
   description: text("description"),
-  price: integer("price").default(0),
+  price: integer("price").default(0).notNull(),
   creationDate: timestamp("creation_date").defaultNow().notNull(),
 });

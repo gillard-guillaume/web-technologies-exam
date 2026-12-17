@@ -1,0 +1,49 @@
+STUDENT : GILLARD Guillaume
+NOMA : 26225
+
+Creation of the databackup use : 
+sudo adduser databackup
+
+Adding databackup to docker group to acces docker container :
+sudo usermod -aG docker databackup
+
+Creating the backup folder :
+sudo -i
+mkdir /var/backups/db_petites_annonces
+
+Changing its owner and group :
+sudo chown databackup:databackup /var/backups/db_petites_annonces
+
+Changing to databackup and creating the backup script :
+su - databackup
+cd ~
+nano backup.sh
+
+backup.sh content:
+#!/bin/bash
+# Backup script of deployed database for exam
+
+docker exec webdev-exam-app-1 pg_dump -U user database > /var/backups/db_petites_annonces/db-backup-$(date "+%Y.%m.%d-%H.%M.%S").sql
+
+echo "New database backup executed on $(date)" >> /var/backups/db_petites_annonces/backup.log
+
+making the script executable :
+sudo chmod +x backup.sh
+
+creating the cronjob on databackup cron :
+crontab -e 
+
+crontab content:
+0 3 * * 5 /home/databackup/backup.sh
+
+RESULT :
+ls -la /var/backups/db_petites_annonces :
+total 16
+drwxr-xr-x 2 databackup databackup 4096 Dec 17 10:01 .
+drwxr-xr-x 3 root       root       4096 Dec 17 09:46 ..
+-rw-rw-r-- 1 databackup databackup   61 Dec 17 10:01 backup.log
+-rw-rw-r-- 1 databackup databackup  126 Dec 17 10:01 db-backup-2026.12.17-10.01.59.sql
+
+cat backup.log:
+New database backup executed on Thu Dec 17 10:01:59 UTC 2026
+
