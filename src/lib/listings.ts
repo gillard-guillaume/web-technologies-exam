@@ -19,7 +19,7 @@ export async function getListings() {
 export async function createListing(formData: FormData) {
   const title = formData.get("title") as string;
   const description = formData.get("description") as string;
-  const price = formData.get("price");
+  const price = formData.get("price") as string;
 
   const result = await db.insert(listingsTable).values({
     title,
@@ -46,7 +46,7 @@ export async function readListing(id: number) {
 export async function updateListing(id: number, formData: FormData) {
   const title = formData.get("title") as string;
   const description = formData.get("description") as string;
-  const price = formData.get("price");
+  const price = formData.get("price") as string;
 
   const result = await db
     .update(listingsTable)

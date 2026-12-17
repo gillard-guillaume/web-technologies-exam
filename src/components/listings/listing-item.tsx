@@ -5,7 +5,7 @@ type ListingItemProps = {
     id: number;
     title: string;
     description: string | null;
-    price: number;
+    price: string;
     creationDate: Date;
   };
 };

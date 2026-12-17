@@ -1,0 +1,40 @@
+{
+  "type": "diff",
+  "version": "9",
+  "dialect": "postgres",
+  "id": "d9f8a3e1-b4d7-46c4-b15b-e82f38b3b749",
+  "prevIds": [
+    "b96046fa-801e-49d7-99a7-a70eca3973c6"
+  ],
+  "footprints": [
+    {
+      "statementType": "alter_column",
+      "statementTarget": [
+        "column",
+        "public",
+        "listings",
+        "price"
+      ],
+      "writes": [
+        "s|colprop|public.listings.price.default",
+        "s|colprop|public.listings.price.type"
+      ],
+      "reads": [
+        "n|tbl|public.listings",
+        "n|sch|public",
+        "n|col|public.listings.price"
+      ],
+      "sqlHash": "8c7e20d0f5ac9e52"
+    }
+  ],
+  "deltas": [
+    {
+      "op": "alter",
+      "key": "columns\u0000[\"public\",\"listings\",\"price\"]",
+      "set": {
+        "type": "varchar(255)",
+        "default": null
+      }
+    }
+  ]
+}
