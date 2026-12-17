@@ -3,7 +3,7 @@ import { createListing } from "@/src/lib/listings";
 export default function ListingCreateForm() {
   return (
     <div className="mx-auto max-w-lg rounded-xl border bg-[#f0e5d8] p-6 text-gray-900 shadow-md">
-      <h2 className="mb-6 text-2xl font-bold text-gray-900">Create a book</h2>
+      <h2 className="mb-6 text-2xl font-bold text-gray-900">Create an Add</h2>
 
       <form action={createListing} className="flex flex-col gap-4">
         <div className="flex flex-col gap-1">
@@ -47,7 +47,7 @@ export default function ListingCreateForm() {
           type="submit"
           className="rounded-md bg-blue-600 px-4 py-2 font-medium text-[#f0e5d8] hover:bg-blue-700"
         >
-          Create book
+          Create Add
         </button>
       </form>
     </div>

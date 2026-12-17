@@ -12,9 +12,9 @@ export default async function EditListingPage(props: EditListPageProps) {
 
   const { id } = await props.params;
 
-  const book = await readListing(Number(id));
+  const listing = await readListing(Number(id));
 
-  if (!book) {
+  if (!listing) {
     notFound();
   }
 

@@ -6,7 +6,7 @@ type ListingReadFormProps = {
     id: number;
     title: string;
     description: string | null;
-    price: number;
+    price: number | 0;
     creationDate: Date;
   };
 };

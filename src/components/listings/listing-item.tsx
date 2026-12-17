@@ -5,12 +5,12 @@ type ListingItemProps = {
     id: number;
     title: string;
     description: string | null;
-    price: number;
+    price: number | 0;
     creationDate: Date;
   };
 };
 
-export default function BookItem(props: ListingItemProps) {
+export default function ListingItem(props: ListingItemProps) {
   return (
     <article className="rounded-xl border border-gray-200 bg-[#f0e5d8] p-5 text-gray-900 shadow-sm hover:shadow-md">
       <h2 className="mb-2 text-xl font-bold text-gray-900">

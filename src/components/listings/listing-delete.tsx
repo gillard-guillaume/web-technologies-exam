@@ -11,7 +11,7 @@ export default function ListingDelete(props: ListingDeleteProps) {
         type="submit"
         className="rounded-md bg-red-600 px-4 py-2 text-[#f0e5d8] hover:bg-red-700"
       >
-        Delete
+        Delete Add
       </button>
     </form>
   );
