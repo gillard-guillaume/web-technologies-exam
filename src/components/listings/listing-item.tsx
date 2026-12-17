@@ -15,7 +15,7 @@ export default function ListingItem(props: ListingItemProps) {
     <article className="rounded-xl border border-gray-200 bg-[#f0e5d8] p-5 text-gray-900 shadow-sm hover:shadow-md">
       <h2 className="mb-2 text-xl font-bold text-gray-900">
         <Link
-          href={`/books/${props.listing.id}`}
+          href={`/listings/${props.listing.id}`}
           className="hover:text-blue-600"
         >
           {props.listing.title}

@@ -3,6 +3,8 @@ https://github.com/gillard-guillaume/web-technologies-exam
 deployed on main 
 available at : https://pat.infolab.ecam.be:64318/
 
+Site de l'examen blanc toujours dispo mais pas le nouveau site a cause de l'erreur meme principe 
+
 ERREUR Lors du build
 Error: buildx failed with: ERROR: failed to build: failed to solve: failed to push ghcr.io/gillard-guillaume/web-technologies-exam:latest: denied: permission_denied: write_package
 
@@ -13,3 +15,5 @@ disponnible sur le port https aussi mais avec l'addresse ip
 https://193.191.240.67:64318/
 
 Tout les fichiers sont modifié de la meme manieres 
+
+
