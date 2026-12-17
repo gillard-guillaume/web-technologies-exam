@@ -1,0 +1,15 @@
+https://github.com/gillard-guillaume/web-technologies-exam
+
+deployed on main 
+available at : https://pat.infolab.ecam.be:64318/
+
+ERREUR Lors du build
+Error: buildx failed with: ERROR: failed to build: failed to solve: failed to push ghcr.io/gillard-guillaume/web-technologies-exam:latest: denied: permission_denied: write_package
+
+Deployement de la meme maniere de mon site perso :
+https://github.com/gillard-guillaume/web-technologies
+
+disponnible sur le port https aussi mais avec l'addresse ip
+https://193.191.240.67:64318/
+
+Tout les fichiers sont modifié de la meme manieres 
